@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OMR Evaluation System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      body { font-family: Arial, sans-serif; margin: 40px; background-color: #f9f9f9; }
+      h1 { color: #336699; }
+      a { text-decoration: none; color: #007BFF; font-size: 18px; }
+      a:hover { text-decoration: underline; }
+      ul { list-style-type: none; padding: 0; }
+      li { margin: 15px 0; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Automated OMR Evaluation System</h1>
+    <p>Use the links below to get started:</p>
+    <ul>
+        <li><a href="{{ url_for('omr.upload_omr') }}">Upload OMR Sheets</a></li>
+        <li><a href="{{ url_for('omr.results') }}">View Evaluation Results</a></li>
+    </ul>
+</body>
+</html>

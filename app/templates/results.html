@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OMR Results</title>
+</head>
+<body>
+    <h2>OMR Evaluation Results</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>ID</th>
+            <th>Filename</th>
+            <th>Math</th>
+            <th>Physics</th>
+            <th>Chemistry</th>
+            <th>Biology</th>
+            <th>GK</th>
+            <th>Total</th>
+        </tr>
+        {% for r in results %}
+        <tr>
+            <td>{{ r.id }}</td>
+            <td>{{ r.filename }}</td>
+            <td>{{ r.subject1 }}</td>
+            <td>{{ r.subject2 }}</td>
+            <td>{{ r.subject3 }}</td>
+            <td>{{ r.subject4 }}</td>
+            <td>{{ r.subject5 }}</td>
+            <td>{{ r.total }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <a href="{{ url_for('main.home') }}">Home</a>
+</body>
+</html>
